@@ -1,0 +1,4 @@
+STN_Code,Latitude,Longitude,Sampling_Date,Temperature (°C),Dissolved_O2 (mg/L),pH,BOD (mg/L),Fecal Coliform (MPN/100ml),Total Coliform (MPN/100ml),Chlorophyll (mg/m3),Turbidity (mg/L),COD (mg/L),Total Dissolved Solids (mg/L),Total Suspended Solids (mg/L)
+CPCB_1071,25.321486,83.035285,18-05-2021,,7.5,8.32,4,13000.0,,,,,,
+CPCB_1071,25.321486,83.035285,01-08-2021,,6.7,7.82,4.1,13000.0,,,,,,
+CPCB_1071,25.321486,83.035285,15-09-2021,,6.2,7.69,3.7,9200.0,,,,,,
